@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mundo Motor: noticias, resultados y actualidad del automovilismo argentino e internacional.">
+
+  <title>Mundo Motor | Automovilismo</title>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- ENCABEZADO -->
+  <header class="header">
+
+    <div class="logo">
+      <span class="logo-icon">🏁</span>
+      <div>
+        <h1>MUNDO MOTOR</h1>
+        <p>Toda la pasión del automovilismo</p>
+      </div>
+    </div>
+
+    <div class="hora-argentina">
+      <span>Hora de Argentina</span>
+      <strong id="reloj">--:--:--</strong>
+    </div>
+
+  </header>
+
+  <!-- NAVEGACIÓN -->
+  <nav class="navegacion">
+    <a href="#inicio">Inicio</a>
+    <a href="#noticias">Noticias</a>
+    <a href="#categorias">Categorías</a>
+    <a href="#calendario">Calendario</a>
+    <a href="#resultados">Resultados</a>
+    <a href="#clasificaciones">Campeonatos</a>
+    <a href="#videos">Videos</a>
+    <a href="#reglamentos">Reglamentos</a>
+  </nav>
+
+  <main>
+
+    <!-- PORTADA -->
+    <section id="inicio" class="portada">
+      <div class="portada-contenido">
+        <span class="etiqueta">MUNDO MOTOR</span>
+        <h2>Toda la pasión del automovilismo en un solo lugar</h2>
+        <p>Noticias, carreras y actualidad del deporte motor argentino e internacional.</p>
+        <a href="#noticias" class="boton">Ver noticias</a>
+      </div>
+    </section>
+
+    <!-- ÚLTIMO MOMENTO -->
+    <section id="ultimo-momento" class="seccion">
+      <h2>🔴 Último momento</h2>
+      <div id="noticias-urgentes" class="rejilla-noticias">
+        <p>Las noticias importantes aparecerán aquí.</p>
+      </div>
+    </section>
+
+    <!-- NOTICIAS -->
+    <section id="noticias" class="seccion">
+      <h2>Últimas noticias</h2>
+
+      <div class="buscador">
+        <input
+          type="search"
+          id="buscar-noticias"
+          placeholder="Buscar noticias, pilotos o equipos..."
+        >
+
+        <select id="filtro-categoria">
+          <option value="todas">Todas las categorías</option>
+          <option value="formula1">Fórmula 1</option>
+          <option value="tc">Turismo Carretera</option>
+          <option value="tn">Turismo Nacional</option>
+          <option value="motogp">MotoGP</option>
+          <option value="nascar">NASCAR</option>
+          <option value="wrc">WRC</option>
+          <option value="indycar">IndyCar</option>
+        </select>
+      </div>
+
+      <div id="lista-noticias" class="rejilla-noticias">
+        <p>Las noticias aparecerán aquí cuando conectemos las fuentes.</p>
+      </div>
+    </section>
+
+    <!-- PRÓXIMA CARRERA -->
+    <section id="proxima-carrera" class="seccion">
+      <h2>🏁 Próxima carrera</h2>
+
+      <div class="panel">
+        <h3 id="nombre-proxima-carrera">Próximamente</h3>
+        <p id="fecha-proxima-carrera">Consultá el calendario de competencias.</p>
+        <div id="cuenta-regresiva">Esperando información...</div>
+        <a href="#calendario" class="boton">Ver calendario</a>
+      </div>
+    </section>
+
+    <!-- EN VIVO -->
+    <section id="en-vivo" class="seccion">
+      <h2>🔴 En vivo</h2>
+      <div id="carreras-en-vivo" class="rejilla">
+        <p>Las competencias en directo aparecerán aquí cuando haya datos disponibles.</p>
+      </div>
+    </section>
+
+    <!-- CATEGORÍAS -->
+    <section id="categorias" class="seccion">
+      <h2>Categorías del automovilismo</h2>
+
+      <div class="rejilla categorias">
+
+        <a href="#formula1" class="tarjeta-categoria">Fórmula 1</a>
+        <a href="#formula2" class="tarjeta-categoria">Fórmula 2</a>
+        <a href="#formula3" class="tarjeta-categoria">Fórmula 3</a>
+        <a href="#indycar" class="tarjeta-categoria">IndyCar</a>
+        <a href="#formulae" class="tarjeta-categoria">Fórmula E</a>
+
+        <a href="#argentino" class="tarjeta-categoria">Automovilismo Argentino</a>
+        <a href="#tc" class="tarjeta-categoria">Turismo Carretera</a>
+        <a href="#tn" class="tarjeta-categoria">Turismo Nacional</a>
+        <a href="#turismo-pista" class="tarjeta-categoria">Turismo Pista</a>
+        <a href="#tc-pickup" class="tarjeta-categoria">TC Pick Up</a>
+        <a href="#top-race" class="tarjeta-categoria">Top Race</a>
+        <a href="#rally-argentino" class="tarjeta-categoria">Rally Argentino</a>
+
+        <a href="#motogp" class="tarjeta-categoria">MotoGP</a>
+        <a href="#moto2" class="tarjeta-categoria">Moto2</a>
+        <a href="#moto3" class="tarjeta-categoria">Moto3</a>
+        <a href="#superbike" class="tarjeta-categoria">Superbike</a>
+
+        <a href="#wrc" class="tarjeta-categoria">WRC</a>
+        <a href="#nascar" class="tarjeta-categoria">NASCAR</a>
+        <a href="#wec" class="tarjeta-categoria">WEC y Le Mans</a>
+        <a href="#dakar" class="tarjeta-categoria">Dakar</a>
+
+      </div>
+    </section>
+
+    <!-- AUTOMOVILISMO ARGENTINO -->
+    <section id="argentino" class="seccion">
+      <h2>🇦🇷 Automovilismo Argentino</h2>
+      <div id="noticias-argentinas" class="rejilla-noticias">
+        <p>Noticias de las categorías nacionales.</p>
+      </div>
+    </section>
+
+    <!-- CALENDARIO -->
+    <section id="calendario" class="seccion">
+      <h2>📅 Calendario de carreras</h2>
+      <div id="lista-calendario">
+        <p>Próximas fechas y horarios de las competencias.</p>
+      </div>
+    </section>
+
+    <!-- RESULTADOS -->
+    <section id="resultados" class="seccion">
+      <h2>🏆 Resultados relevantes</h2>
+      <div id="lista-resultados">
+        <p>Los resultados destacados aparecerán aquí.</p>
+      </div>
+    </section>
+
+    <!-- CLASIFICACIONES -->
+    <section id="clasificaciones" class="seccion">
+      <h2>Clasificaciones de campeonatos</h2>
+      <div id="lista-clasificaciones">
+        <p>Tablas de pilotos y equipos.</p>
+      </div>
+    </section>
+
+    <!-- VIDEOS -->
+    <section id="videos" class="seccion">
+      <h2>🎬 Videos y momentos destacados</h2>
+      <div id="lista-videos" class="rejilla">
+        <p>Videos de fuentes y canales oficiales.</p>
+      </div>
+    </section>
+
+    <!-- DÓNDE VER -->
+    <section id="donde-ver" class="seccion">
+      <h2>📺 Dónde ver las carreras</h2>
+      <div id="lista-transmisiones">
+        <p>Información y enlaces a transmisiones oficiales.</p>
+      </div>
+    </section>
+
+    <!-- REGLAMENTOS -->
+    <section id="reglamentos" class="seccion">
+      <h2>📖 Reglamentos y explicaciones</h2>
+      <div id="lista-reglamentos">
+        <p>Reglas, banderas, sanciones y formatos de competencia.</p>
+      </div>
+    </section>
+
+    <!-- PREGUNTAS FRECUENTES -->
+    <section id="preguntas" class="seccion">
+      <h2>Preguntas frecuentes</h2>
+      <div id="lista-preguntas"></div>
+    </section>
+
+    <!-- ACERCA DEL SITIO -->
+    <section id="acerca" class="seccion">
+      <h2>Acerca de Mundo Motor</h2>
+      <p>
+        Somos un medio independiente dedicado a informar sobre el
+        automovilismo argentino e internacional.
+      </p>
+    </section>
+
+    <!-- POLÍTICA EDITORIAL -->
+    <section id="politica-editorial" class="seccion">
+      <h2>Política editorial</h2>
+      <p>Priorizamos información verificable, fuentes identificadas y contenido original.</p>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="seccion">
+      <h2>Contacto</h2>
+      <p>Próximamente podrás enviarnos sugerencias e informar errores.</p>
+    </section>
+
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="footer">
+    <h2>MUNDO MOTOR 🏁</h2>
+    <p>Toda la pasión del automovilismo en un solo lugar.</p>
+
+    <div class="enlaces-legales">
+      <a href="privacidad.html">Privacidad y cookies</a>
+      <a href="terminos.html">Términos y condiciones</a>
+    </div>
+
+    <p>© <span id="anio"></span> Mundo Motor. Medio independiente.</p>
+  </footer>
+
+  <script src="app.js"></script>
+
+</body>
+  </html>
+      
