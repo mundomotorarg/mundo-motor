@@ -1,0 +1,339 @@
+/* =================================
+   MUNDO MOTOR - DISEÑO PRINCIPAL
+   Fondo oscuro, rojo y blanco
+================================= */
+
+:root {
+  --fondo: #101010;
+  --panel: #1b1b1b;
+  --panel-claro: #252525;
+  --rojo: #e32636;
+  --blanco: #ffffff;
+  --gris: #b8b8b8;
+  --borde: #333333;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--fondo);
+  color: var(--blanco);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ENCABEZADO */
+
+header {
+  background: #080808;
+  border-bottom: 3px solid var(--rojo);
+  padding: 18px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+header h1 {
+  font-size: 30px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+header h1 span {
+  color: var(--rojo);
+}
+
+#reloj {
+  color: var(--gris);
+  font-size: 14px;
+}
+
+/* MENÚ */
+
+nav {
+  background: #171717;
+  padding: 12px 5%;
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--borde);
+}
+
+nav a {
+  font-size: 14px;
+  font-weight: bold;
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: var(--rojo);
+}
+
+/* CONTENIDO GENERAL */
+
+main {
+  width: 90%;
+  max-width: 1250px;
+  margin: 25px auto;
+}
+
+section {
+  margin-bottom: 35px;
+  scroll-margin-top: 20px;
+}
+
+h2 {
+  font-size: 25px;
+  margin-bottom: 18px;
+  border-left: 5px solid var(--rojo);
+  padding-left: 12px;
+}
+
+h3 {
+  margin-bottom: 10px;
+}
+
+p {
+  color: var(--gris);
+}
+
+/* PORTADA */
+
+#portada {
+  background:
+    linear-gradient(90deg, #080808 10%, #171717 90%);
+  border-bottom: 4px solid var(--rojo);
+  padding: 55px 35px;
+  border-radius: 8px;
+}
+
+#portada h2 {
+  font-size: clamp(28px, 5vw, 48px);
+  border: none;
+  padding: 0;
+  margin-bottom: 12px;
+}
+
+#portada p {
+  font-size: 18px;
+  max-width: 650px;
+}
+
+/* NOTICIAS Y TARJETAS */
+
+.grid-noticias,
+.grid-categorias,
+.grid-general {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.tarjeta,
+.noticia,
+.categoria,
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  padding: 18px;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.tarjeta:hover,
+.noticia:hover,
+.categoria:hover {
+  transform: translateY(-3px);
+  border-color: var(--rojo);
+}
+
+.noticia img,
+.tarjeta img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 5px;
+  margin-bottom: 12px;
+}
+
+.noticia h3,
+.tarjeta h3 {
+  font-size: 19px;
+  margin-bottom: 8px;
+}
+
+.noticia p,
+.tarjeta p {
+  font-size: 14px;
+}
+
+.etiqueta {
+  display: inline-block;
+  background: var(--rojo);
+  color: white;
+  padding: 3px 9px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: bold;
+  margin-bottom: 9px;
+}
+
+/* BOTONES */
+
+button,
+.boton {
+  background: var(--rojo);
+  color: white;
+  border: none;
+  padding: 11px 17px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  display: inline-block;
+  margin-top: 12px;
+}
+
+button:hover,
+.boton:hover {
+  background: #b91828;
+}
+
+/* BUSCADOR Y FILTROS */
+
+input,
+select,
+textarea {
+  width: 100%;
+  background: #202020;
+  color: white;
+  border: 1px solid #444;
+  border-radius: 5px;
+  padding: 12px;
+  margin: 7px 0;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 1px solid var(--rojo);
+}
+
+/* TABLAS */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--panel);
+  margin-top: 12px;
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--borde);
+}
+
+th {
+  background: #292929;
+  color: var(--rojo);
+}
+
+/* AVISOS */
+
+.ultimo-momento {
+  background: #2a1114;
+  border-left: 5px solid var(--rojo);
+  padding: 16px;
+  border-radius: 5px;
+}
+
+.estado-en-vivo {
+  color: #ff4545;
+  font-weight: bold;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+  background: #080808;
+  border-top: 3px solid var(--rojo);
+  padding: 30px 5%;
+  text-align: center;
+  margin-top: 45px;
+}
+
+footer p {
+  font-size: 13px;
+  margin: 7px 0;
+}
+
+footer a {
+  color: var(--rojo);
+}
+
+/* CELULARES Y TABLETS */
+
+@media (max-width: 800px) {
+  .grid-noticias,
+  .grid-categorias,
+  .grid-general {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  #portada {
+    padding: 35px 20px;
+  }
+}
+
+@media (max-width: 550px) {
+  main {
+    width: 94%;
+  }
+
+  .grid-noticias,
+  .grid-categorias,
+  .grid-general {
+    grid-template-columns: 1fr;
+  }
+
+  h2 {
+    font-size: 21px;
+  }
+
+  nav {
+    gap: 16px;
+  }
+
+  th,
+  td {
+    padding: 8px;
+    font-size: 13px;
+  }
+  }
